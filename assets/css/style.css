@@ -1,0 +1,118 @@
+body {
+    background-color: #f4f6f9 !important;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.form-card {
+    border-radius: 15px;
+    background-color: #ffffff;
+}
+
+.form-control {
+    border-radius: 8px;
+    height: 44px;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+    border-color: #17a2b8;
+    box-shadow: none;
+}
+
+.product-card-wrapper {
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s ease;
+}
+
+.product-card-wrapper:hover {
+    transform: translateY(-8px);
+}
+
+.product-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.image-container {
+    width: 100%;
+    height: 200px;
+    background-color: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+.product-card-wrapper:hover .product-img {
+    transform: scale(1.08);
+}
+
+.card-title-custom {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #212529;
+}
+
+.truncate-text {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.price-tag {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #28a745;
+}
+
+.rating-badge {
+    color: white !important;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+.badge-warning-custom {
+    background-color: #ff9800 !important;
+}
+
+.brand-text {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+.highlight .product-card {
+    box-shadow: 0 0 0 3px #28a745 !important;
+    animation: pulseGlow 1.5s ease;
+}
+
+#spinner {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+@keyframes pulseGlow {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+    100% { transform: scale(1); }
+}
